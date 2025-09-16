@@ -1,0 +1,13 @@
+-Các khái niệm cơ bản
++,Bit: Đơn vị nhỏ nhất của thông tin trong máy tính, chỉ có thể nhận giá trị 0 hoặc 1.
++,Byte: Một nhóm gồm 8 bit, thường dùng để biểu diễn một ký tự (chữ cái, số, dấu, …) trong máy tính.
+
+-Các đơn vị lưu trữ (từ nhỏ đến lớn)
++,Kilobyte (KB): Khoảng vài trang văn bản đơn giản (hàng ngàn byte).
++,Megabyte (MB): Dùng để lưu một bản nhạc MP3 hoặc vài bức ảnh chất lượng trung bình.
++,Gigabyte (GB): Thường dùng để lưu phim, bộ cài phần mềm, hoặc hàng nghìn bức ảnh.
++,Terabyte (TB): Dung lượng lớn, thường dùng cho ổ cứng để lưu trữ hàng trăm phim hoặc hàng triệu tài liệu.
+
+-Hai quy ước chuyển đổi
++,Quy ước binary (IEC): 1 KB = 1024 bytes, 1 MB = 1024 KB, … (dựa trên lũy thừa của 2).
++,Quy ước decimal (SI): 1 KB = 1000 bytes, 1 MB = 1000 KB, … (dựa trên lũy thừa của 10).

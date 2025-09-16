@@ -1,0 +1,16 @@
+1 MB = 1024 KB, 1 KB = 1024 byte.
+Quy đổi 1 ảnh = 2 MB: 2×1024×1024=2,097,152 byte
+-Với 5 ảnh:
++,Dung lượng = 5×2MB = 10 MB
++,Quy đổi sang KB: 10×1024 = 10,240 KB
++,Quy đổi sang Byte: 10×1024×1024 = 10,485,760 byte.
++,Quy đổi sang GB: 10/1024 ≈ 0.00977GB
+
+1 MB = 1000 KB, 1 KB = 1000 byte.
+
+-Quy đổi 1 ảnh = 2 MB: 2×1000×1000=2,000,000byte
+-Với 5 ảnh:
++,Dung lượng = 5×2MB=10MB.
++,Quy đổi sang KB: 10×1000=10,000KB.
++,Quy đổi sang Byte: 10×1000×1000=10,000,000byte.
++,Quy đổi sang GB: 1000/10=0.01GB.

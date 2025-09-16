@@ -1,0 +1,7 @@
++, Nhập dữ liệu  =>  Khách hàng nhập thông tin: chọn sản phẩm, số lượng, địa chỉ, phương thức thanh toán
+
++, Xử lý dữ liệu =>  Hệ thống kiểm tra tồn kho, tính tổng tiền, áp dụng mã giảm giá, xác thực thanh toán
+
++, Lưu trữ dữ liệu =>  Lưu thông tin đơn hàng, thông tin khách hàng, trạng thái thanh toán vào cơ sở dữ liệu
+
++, Xuất kết quả =>  Hiển thị xác nhận đơn hàng trên màn hình, gửi email/SMS cho khách, thông báo cho kho và đơn vị vận chuyển

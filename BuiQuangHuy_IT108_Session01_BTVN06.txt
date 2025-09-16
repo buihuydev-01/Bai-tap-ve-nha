@@ -1,0 +1,4 @@
+Bước 1: Input: Nhập điểm kiểm tra, điểm thi vào hệ thống.
+Bước 2: Processing: Tính điểm trung bình, xếp loại học lực.
+Bước 3: Storage: Lưu trữ điểm và thông tin trong cơ sở dữ liệu.
+Bước 4: Output: Hiển thị bảng điểm, in phiếu báo điểm (Hoặc trả bài thi).
